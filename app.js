@@ -6,7 +6,7 @@ const WATCH_INCIDENT_PREF='malwing-watch-event-enabled-v2', INCIDENT_CONFIG_PREF
 const RESULT_AT=Date.parse('2026-12-07T10:00:00+01:00');
 const RESULT_NOTICE='L’esito verrà comunicato online il 7 dicembre 2026 alle ore 10:00 (ora italiana).';
 const ACCESS_PASSWORD='197381';
-const RESUMPTION_NOTICE='In seguito alla squalifica del partecipante Luca Celentinato per irregolarità, il concorso si terrà nella data sopra indicata. Le nuove regole saranno comunicate ai tre partecipanti rimasti nelle prossime ore via e-mail.';
+const RESUMPTION_NOTICE='L’organizzazione del concorso ha stabilito che la prova si svolgerà il 30 novembre 2026, con inizio alle ore 10:00. Sono ammessi alla partecipazione tre concorrenti.';
 const fullNames=['Ramona Talescu','Antonio Silini','Lucia Castorini'];
 const names=['Ramona T.','Antonio S.','Lucia C.'],sessions=['Storia','Cultura generale I','Cultura generale II','Geografia'];
 const $=s=>document.querySelector(s),rand=(a,b)=>Math.floor(a+Math.random()*(b-a+1));
