@@ -26,3 +26,6 @@
 
 
 .cards{grid-template-columns:repeat(3,minmax(0,1fr))}.resumption-notice{font-size:13px;line-height:1.85;color:#697487;border-left:3px solid #b2a9eb;padding:4px 0 4px 15px;margin:16px 0 20px;max-width:480px}@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.cards{grid-template-columns:1fr}}
+
+
+.time-preview{margin:22px 0;padding:18px;border:1px solid #dcd7f6;border-radius:12px;background:#f7f5ff}.time-preview>strong{font-size:14px;color:#5145b7}.time-preview p{font-size:13px;line-height:1.7;color:#646b80}.time-preview input[type=range]{padding:0;accent-color:#6356d8}.preview-fields{display:flex;align-items:center;gap:12px;margin-top:12px}.preview-fields label{margin:0}.preview-fields input{width:110px}.preview-presets{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.preview-presets button{padding:8px 10px;font-size:12px}#previewPosition{font-variant-numeric:tabular-nums;font-weight:700;color:#5145b7}
