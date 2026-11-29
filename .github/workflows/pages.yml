@@ -27,10 +27,12 @@ jobs:
           cp -R data _site/data
           touch _site/.nojekyll
           node scripts/check-published-site.cjs
+          node tests/admin-events.cjs
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v5
+
 
